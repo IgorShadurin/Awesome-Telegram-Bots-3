@@ -26,4 +26,4 @@ Awesome Telegram Bots
 | Book March Bot | BookmarchBot saves your favorite links so you can easily find & send them later. |
 | Stickers | Create Telegram Stickers and get usage stats for your stickers with this bot. This is official bot from Telegram. |
 | Stickers Downloader Bot | With this bot you can extract (download) the telegram classic stickers and Animated stickers to zip file |
-| [Weight Goal Bot](https://t.me/my_weight_goal_bot) | Group bot for photo-backed weekly weight goals, progress charts, reminders, and achievements in English, Russian, and Chinese. [Open source](https://github.com/IgorShadurin/weight-telegram-bot). |
+| [Weight Goal Bot](https://t.me/my_weight_goal_bot) | Group bot for photo-backed weekly weight goals, charts, reminders, 53 achievements, and nine natural localizations. [Apache-2.0 source](https://github.com/IgorShadurin/weight-telegram-bot). |
